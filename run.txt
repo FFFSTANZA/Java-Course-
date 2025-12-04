@@ -1,0 +1,17 @@
+
+
+javac \
+      --module-path ~/javafx-sdk/javafx-sdk-21.0.2/lib \
+      --add-modules javafx.controls,javafx.fxml \
+      -d bin/ \
+      src/CourseManagementApp.java
+
+
+cp src/style.css bin/
+
+
+java \
+      --module-path ~/javafx-sdk/javafx-sdk-21.0.2/lib \
+      --add-modules javafx.controls,javafx.fxml \
+      -cp bin/ \
+      CourseManagementApp
